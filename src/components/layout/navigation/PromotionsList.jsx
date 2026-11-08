@@ -1,12 +1,15 @@
 import ProductItem from "../../product/ProductItem.jsx";
 import {useProductStore} from "../../../stores/ProductStore.js";
 import {useEffect} from "react";
+import {useUserStore} from "../../../stores/UserStore.js";
 
 export default function PromotionsList({className = ''}){
     const {
         getProducts,
         products
     } = useProductStore()
+
+    const {user} = useUserStore()
 
     useEffect(() => {
         const load = async () => {
@@ -16,7 +19,7 @@ export default function PromotionsList({className = ''}){
         }
 
         load()
-    }, []);
+    }, [user?.id]);
 
 
     return (

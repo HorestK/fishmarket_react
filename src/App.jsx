@@ -5,20 +5,22 @@ import Home from "./pages/Home.jsx";
 import {BrowserRouter as Router, Routes, Route} from "react-router-dom";
 import {ROUTES} from "./routes/routes.js";
 import Show from "./pages/product/Show.jsx";
+import WishList from "./pages/user/WishList.jsx";
 
 function App() {
     return (
         <>
-            <Header className='mb-8'/>
-            <main>
-                <Router>
+            <Router>
+                <Header className='mb-8'/>
+                <main>
                     <Routes>
                         <Route path={ROUTES.HOME} element={<Home/>}/>
                         <Route path={ROUTES.PRODUCT_SHOW} element={<Show/>}/>
+                        <Route path={ROUTES.USER_WISHLIST} element={<WishList/>}/>
                     </Routes>
-                </Router>
-            </main>
-            <Footer/>
+                </main>
+                <Footer/>
+            </Router>
         </>
     )
 }

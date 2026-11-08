@@ -1,5 +1,8 @@
-import MenuButton from "./navigation/MenuButton.jsx";
+import BurgerMenu from "./navigation/BurgerMenu.jsx";
 import SearchBar from "./search/SearchBar.jsx";
+import {Link} from "react-router-dom";
+import {ROUTES} from "../../routes/routes.js";
+import DesktopMenu from "./navigation/DesktopMenu.jsx";
 
 export default function Header({className='', ...props}){
     return (
@@ -17,7 +20,7 @@ export default function Header({className='', ...props}){
         `}>
             <div className='flex items-center justify-between w-full lg:w-[95%]'>
                 <div className='flex gap-10'>
-                    <span className='text-2xl font-bold text-[#1B4332]'>● РЫБАЛКА</span>
+                    <Link to={ROUTES.HOME} className='text-2xl font-bold text-[#1B4332]'>● РЫБАЛКА</Link>
                     <button type='button'
                             className='
                             text-white
@@ -33,21 +36,8 @@ export default function Header({className='', ...props}){
                     </button>
                     <SearchBar/>
                 </div>
-                <MenuButton/>
-                <div className='gap-1 hidden lg:flex'>
-                    <button type='button'
-                            className='text-[#1B4332] text-xs rounded py-2 px-4 hover:cursor-pointer'>
-                        Избранное
-                    </button>
-                    <button type='button'
-                            className='text-[#1B4332] text-xs rounded py-2 px-4 hover:cursor-pointer'>
-                        Корзина
-                    </button>
-                    <button type='button'
-                            className='text-[#1B4332] text-xs rounded py-2 px-4 hover:cursor-pointer'>
-                        Войти
-                    </button>
-                </div>
+                <BurgerMenu/>
+                <DesktopMenu/>
             </div>
         </header>
     )

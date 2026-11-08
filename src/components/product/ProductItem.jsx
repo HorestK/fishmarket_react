@@ -2,6 +2,7 @@ import defaultImage from '../../assets/Image-not-found.png'
 import {generatePath, Link} from "react-router-dom";
 import {ROUTES} from "../../routes/routes.js";
 import Button from "../ui/Button.jsx";
+import Like from "../ui/Like.jsx";
 
 export default function ProductItem({product}){
     return (
@@ -24,7 +25,10 @@ export default function ProductItem({product}){
                         <span className='text-[#1B4332]'>{product?.sale_price || ''}</span>
                     </div>
                     : <span className='text-[#1B4332]'>{product?.price || ''}</span>}
-                <Button className='py-1 px-3 text-xs'>В КОРЗИНУ</Button>
+                <div className='flex flex-wrap gap-3'>
+                    <Like className='w-[25px] h-[25px]' productId={product.id} isLiked={product.is_liked}/>
+                    <Button className='py-1 px-3 text-xs'>В КОРЗИНУ</Button>
+                </div>
             </div>
         </div>
     )

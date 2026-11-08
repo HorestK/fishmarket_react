@@ -25,7 +25,7 @@ export default function BannerCatalog({className = '', ...props}){
                  lg:-translate-x-0
                  '
             />
-            <div className='absolute inset-4 z-50 w-full md:w-full md:flex md:items-center md:ml-6 lg:justify-center'>
+            <div className='absolute inset-4 z-10 w-full md:w-full md:flex md:items-center md:ml-6 lg:justify-center'>
                 <div className='w-[60%] md:w-[40%]'>
                     <h1 className='text-white font-bold text-xl leading-tight mb-4 md:mb-10 md:text-4xl lg:w-[60%]'>
                         ПРОФЕССИОНАЛЬНЫЕ СНАСТИ
