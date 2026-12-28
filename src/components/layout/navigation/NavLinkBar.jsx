@@ -1,12 +1,11 @@
 import {Link} from "react-router-dom";
 
-export default function NavLinkBar({link, value}){
-    const numOfBars = 4;
-
+export default function NavLinkBar({link, value, ...props}){
     return (
         <Link to={link}
-              className={`w-full 
-                          h-1/${numOfBars} 
+              {...props}
+              className={`w-full
+                          h-[50px] 
                           border 
                           border-t-0
                           border-b-[#1B4332] 

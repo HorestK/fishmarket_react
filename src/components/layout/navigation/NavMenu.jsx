@@ -3,18 +3,40 @@ import {ROUTES} from "../../../routes/routes.js";
 import NavButtonBar from "./NavButtonBar.jsx";
 import {createPortal} from "react-dom";
 import {useMenu} from "../../../hooks/useMenu.jsx";
+import {useUserStore} from "../../../stores/UserStore.js";
+import {useState} from "react";
 
 export default function NavMenu(){
     const {openedNameModal, renderModalWindow, openLog} = useMenu()
+    const {user, userLogout} = useUserStore()
+    const [isMenuOpen, setIsMenuOpen] = useState(true)
+
+    const handleClose = () => {
+        setIsMenuOpen(false)
+    }
 
     return (
         <>
-            <nav className='w-full h-[200px] bg-white absolute top-[78px] z-30 border border-t-[#1B4332]'>
-                <NavButtonBar value={'Войти'} onClick={openLog}/>
-                <NavLinkBar link={ROUTES.PRODUCT_WISHLIST} value={'Избранное'}/>
-                <NavLinkBar link={ROUTES.PRODUCT_CART} value={'Корзина'}/>
-                <NavLinkBar link={ROUTES.PRODUCT_INDEX} value={'Каталог'}/>
-            </nav>
+            {isMenuOpen && <nav className='w-full
+                            bg-white
+                            absolute
+                            top-[78px]
+                            z-30
+                            border
+                            flex
+                            flex-1
+                            flex-col
+                            border-t-[#1B4332]
+                            lg:hidden
+                            '>
+                {!user?.id && <NavButtonBar value={'Войти'} onClick={openLog}/>}
+                {user?.id && <>
+                    <NavLinkBar link={ROUTES.USER_WISHLIST} value={'Избранное'} onClick={handleClose}/>
+                    <NavLinkBar link={ROUTES.PRODUCT_CART} value={'Корзина'} onClick={handleClose}/>
+                </>}
+                <NavLinkBar link={ROUTES.PRODUCT_INDEX} value={'Каталог'} onClick={handleClose}/>
+                {user?.id && <NavButtonBar value={'Выйти'} onClick={userLogout}/>}
+            </nav>}
             {openedNameModal && createPortal(renderModalWindow(), document.body)}
         </>
     );

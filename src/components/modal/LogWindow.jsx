@@ -38,7 +38,7 @@ export default function LogWindow({isOpen, onClose, openRegWindow}){
                                p-5
                                md:w-[50vw]
                                md:left-[24vw]
-                               md:h-[25vh]
+                               md:h-30vh]
                                md:top-[38vh]
                                lg:w-[30vw]
                                lg:left-[35vw]

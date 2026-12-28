@@ -1,0 +1,71 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Диаграмма компонентов" id="tetris2-components">
+    <mxGraphModel dx="1226" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="exe" value="Project2.exe&#xa;(исполняемый файл)" style="shape=module;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;jettyWidth=20;jettyHeight=10;" parent="1" vertex="1">
+          <mxGeometry x="430" y="150" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vcx" value="Project2.vcxproj&#xa;(файл проекта)" style="shape=module;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;jettyWidth=20;jettyHeight=10;" parent="1" vertex="1">
+          <mxGeometry x="430" y="280" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="MyForm.cpp&#xa;(точка входа в приложение)" style="shape=module;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;jettyWidth=20;jettyHeight=10;" parent="1" vertex="1">
+          <mxGeometry x="430" y="410" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="form" value="MyForm.h&#xa;(главная форма: меню, выбор уровня, игровой процесс, класс TetrisPlayer)" style="shape=module;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;jettyWidth=20;jettyHeight=10;" parent="1" vertex="1">
+          <mxGeometry x="410" y="560" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bmp" value="bitmap1.bmp&lt;br&gt;(битовая карта)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="80" y="480" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bg" value="background.wav&#xa;(фоновая музыка)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="790" y="540" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="clr" value="clear.wav&#xa;(звук удаления линии)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="790" y="640" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;" parent="1" source="exe" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;" parent="1" source="vcx" target="main" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;" parent="1" source="main" target="form" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;exitX=0;exitY=0.5;exitDx=10;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="form" target="bmp" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;" parent="1" source="form" target="bg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=none;dashed=1;html=1;endArrow=open;endFill=0;" parent="1" source="form" target="clr" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--1" value="highscore.txt&lt;br&gt;(сохранение)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="80" y="600" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=10;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" parent="1" source="form" target="aGsfuQ6_ycpH4y_w_F4--1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--3" value="tetris_logo.png&lt;br&gt;(изображение)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="80" y="720" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=10;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" parent="1" source="form" target="aGsfuQ6_ycpH4y_w_F4--3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--5" value="Tetris2Spravka.chm&lt;br&gt;(справочник)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="800" y="740" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aGsfuQ6_ycpH4y_w_F4--6" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" parent="1" source="form" target="aGsfuQ6_ycpH4y_w_F4--5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

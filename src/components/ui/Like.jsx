@@ -16,16 +16,12 @@ export default function Like({className = '', productId, isLiked}){
 
     const toggleLike = async (userId, productId) => {
         try{
-            console.log(user);
-
             axios.defaults.withCredentials = true
             axios.defaults.withXSRFToken = true
             await axios.get(ROUTES.HOST + '/sanctum/csrf-cookie')
             const res = await axios.post(ROUTES.HOST_API
                 + generatePath(ROUTES.LIKE_PRODUCT, {userId: userId, productId: productId}))
             setCurrentIcon(!currentIcon)
-
-            console.log(res);
         }catch (e){
             console.error(e)
         }

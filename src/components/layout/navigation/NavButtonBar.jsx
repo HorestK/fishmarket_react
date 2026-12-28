@@ -1,11 +1,9 @@
 export default function NavButtonBar({value, onClick}) {
-    const numOfBars = 4
-
     return (
         <button type='button'
                 onClick={onClick}
                 className={`w-full 
-                          h-1/${numOfBars} 
+                          h-[50px]
                           border 
                           border-t-0
                           border-b-[#1B4332] 

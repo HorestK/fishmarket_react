@@ -29,16 +29,14 @@ export default function RegWindow({isOpen, onClose, openLogWindow}){
             }}
                 className='bg-white
                              rounded
-                             h-[36vh]
+                             h-[40vh]
                              w-full
                              absolute
-                             top-[32vh]
+                             top-[30vh]
                              z-50
                              p-5
                              md:w-[50vw]
                              md:left-[25vw]
-                             md:h-[32vh]
-                             md:top-[34vh]
                              lg:w-[30vw]
                              lg:left-[35vw]
                              xl:w-[20vw]

@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="Vs0CPxVicjrINbfyC-Dj">
+    <mxGraphModel dx="891" dy="622" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-1" value="Медикаменты" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="120" width="150" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-2" value="PK" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-1">
+          <mxGeometry y="20" width="150" height="30" as="geometry">
+            <mxRectangle y="20" width="150" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-3" value="id медикамента" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-2">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-4" value="FK" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-1">
+          <mxGeometry y="50" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-5" value="id категории к которой относится" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-4">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-6" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-1">
+          <mxGeometry y="80" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-7" value="название" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-6">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-8" value="требуется рецепт" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-6">
+          <mxGeometry x="20" y="30" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-13" value="Категории" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-15" value="PK" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-13">
+          <mxGeometry y="20" width="150" height="30" as="geometry">
+            <mxRectangle y="20" width="150" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-16" value="id категории" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-15">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-19" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-13">
+          <mxGeometry y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-20" value="название" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-19">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-21" value="описание" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-19">
+          <mxGeometry x="20" y="30" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-22" value="Продажи" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="120" width="150" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-23" value="PK" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-22">
+          <mxGeometry y="20" width="150" height="30" as="geometry">
+            <mxRectangle y="20" width="150" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-24" value="id продажи" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-23">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-25" value="FK" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-22">
+          <mxGeometry y="50" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-26" value="id медикамента" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-25">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-27" style="swimlane;startSize=20;horizontal=0;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-22">
+          <mxGeometry y="80" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-31" value="номер скидочной карты" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-27">
+          <mxGeometry x="20" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-32" value="дата и время" style="whiteSpace=wrap;html=1;" vertex="1" parent="7uSg7HDkXTNXwVaE-iR1-27">
+          <mxGeometry x="20" y="30" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;" edge="1" parent="1" source="7uSg7HDkXTNXwVaE-iR1-15" target="7uSg7HDkXTNXwVaE-iR1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7uSg7HDkXTNXwVaE-iR1-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;" edge="1" parent="1" source="7uSg7HDkXTNXwVaE-iR1-2" target="7uSg7HDkXTNXwVaE-iR1-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
