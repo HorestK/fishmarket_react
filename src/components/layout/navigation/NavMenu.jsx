@@ -5,6 +5,7 @@ import {createPortal} from "react-dom";
 import {useMenu} from "../../../hooks/useMenu.jsx";
 import {useUserStore} from "../../../stores/UserStore.js";
 import {useState} from "react";
+import {generatePath} from "react-router-dom";
 
 export default function NavMenu(){
     const {openedNameModal, renderModalWindow, openLog} = useMenu()
@@ -31,7 +32,10 @@ export default function NavMenu(){
                             '>
                 {!user?.id && <NavButtonBar value={'Войти'} onClick={openLog}/>}
                 {user?.id && <>
-                    <NavLinkBar link={ROUTES.USER_WISHLIST} value={'Избранное'} onClick={handleClose}/>
+                    <NavLinkBar link={generatePath(ROUTES.USER_WISHLIST, {id: user?.id})}
+                                value={'Избранное'}
+                                onClick={handleClose}
+                    />
                     <NavLinkBar link={ROUTES.PRODUCT_CART} value={'Корзина'} onClick={handleClose}/>
                 </>}
                 <NavLinkBar link={ROUTES.PRODUCT_INDEX} value={'Каталог'} onClick={handleClose}/>

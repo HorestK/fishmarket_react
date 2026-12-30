@@ -1,6 +1,6 @@
 import {create} from 'zustand'
 import {handleInput} from "../helpers/helpers.js";
-import axios from "axios";
+import axios from "../api/axios.js";
 import {ROUTES} from "../routes/routes.js";
 
 export const useUserStore
@@ -21,10 +21,9 @@ export const useUserStore
             password: get().user.password,
         }
 
-        axios.defaults.withCredentials = true
-        axios.defaults.withXSRFToken = true
-        await axios.get(ROUTES.HOST + '/sanctum/csrf-cookie')
-        const res = await axios.post(ROUTES.HOST_API + ROUTES.USER_LOG, data)
+        await axios.get('/sanctum/csrf-cookie')
+        const res =
+            await axios.post('/api' + ROUTES.USER_LOG, data)
         get().setUser(res.data.data)
     },
 
@@ -36,18 +35,15 @@ export const useUserStore
             password_confirmation: get().user.password_confirmation
         }
 
-        axios.defaults.withCredentials = true
-        axios.defaults.withXSRFToken = true
-        await axios.get(ROUTES.HOST + '/sanctum/csrf-cookie')
-        const res = await axios.post(ROUTES.HOST_API + ROUTES.USER_REG, data)
+        await axios.get('/sanctum/csrf-cookie')
+        const res = await axios.post('/api' + ROUTES.USER_REG, data)
         get().setUser(res.data.data)
     },
 
     userLogout: async () => {
-        axios.defaults.withCredentials = true
-        axios.defaults.withXSRFToken = true
-        await axios.get(ROUTES.HOST + '/sanctum/csrf-cookie')
-        const res = await axios.post(ROUTES.HOST_API + ROUTES.USER_LOGOUT)
+        await axios.get('/sanctum/csrf-cookie')
+        const res =
+            await axios.post('/api' + ROUTES.USER_LOGOUT)
 
         get().setUser({})
     }
